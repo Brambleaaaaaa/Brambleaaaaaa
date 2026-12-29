@@ -43,18 +43,18 @@
 
 | 作品 | 类型 | 入口 |
 |---|---|---|
-| **今天也要正常下班** | Unity · 30 天离线试玩开发 | [游戏项目](https://github.com/Brambleaaaaaa/normal-workday) |
+| **今天也要正常下班** | Unity · 30 天离线试玩开发 | [游戏项目](https://github.com/Brambleaaaaaa/portfolio/tree/main/games/normal-workday) |
 | **3D Art Showcase** | 角色 / 场景 / 怪物 / 道具 | [建模作品集](https://github.com/Brambleaaaaaa/3d-art-showcase) |
-| **Cinematic Lab** | AI 影视 · 桌面叙事 · 代码动画 | [影视作品集](https://github.com/Brambleaaaaaa/cinematic-lab) |
+| **我在 2015 年用 GPT 做游戏** | 桌面叙事 · 代码动画 | [影视作品集](https://github.com/Brambleaaaaaa/portfolio/tree/main/videos) |
 
 ## 03 · Project index / 项目分类
 
 | 方向 | 内容 | 入口 |
 |---|---|---|
-| **独立游戏 / Games** | 视觉小说、3D 叙事游戏、Game Jam、机制原型 | [游戏作品集](https://github.com/Brambleaaaaaa/portfolio/tree/main/games) · [今天也要正常下班](https://github.com/Brambleaaaaaa/normal-workday) |
+| **独立游戏 / Games** | 视觉小说、3D 叙事游戏、Game Jam、机制原型 | [游戏作品集](https://github.com/Brambleaaaaaa/portfolio/tree/main/games) · [今天也要正常下班](https://github.com/Brambleaaaaaa/portfolio/tree/main/games/normal-workday) |
 | **创意软件 / Creative Tools** | 词刻 CIKE、多语言学习、离线应用、AI 辅助开发 | [Vibe Coding](https://github.com/Brambleaaaaaa/vibecoding) · [词刻在线体验](https://brambleaaaaaa.github.io/cike-multibook/) |
 | **3D 美术 / 3D Art** | 角色、道具、场景、建模与资产生产 | [建模作品集](https://github.com/Brambleaaaaaa/3d-art-showcase) · [AI 漫剧资产流水线](https://github.com/Brambleaaaaaa/ai-manju) |
-| **影视 / Film** | AI 漫剧、游戏影像、镜头设计、剪辑 | [新影视作品集](https://github.com/Brambleaaaaaa/cinematic-lab) · [历史影视作品](https://github.com/Brambleaaaaaa/portfolio/tree/main/videos) · [制作工作流](https://github.com/Brambleaaaaaa/ai-manju) |
+| **影视 / Film** | AI 漫剧、游戏影像、镜头设计、剪辑 | [新影视作品集](https://github.com/Brambleaaaaaa/portfolio/tree/main/videos) · [历史影视作品](https://github.com/Brambleaaaaaa/portfolio/tree/main/videos) · [制作工作流](https://github.com/Brambleaaaaaa/ai-manju) |
 | **叙事与策划 / Writing** | 小说、剧本、叙事设计、游戏策划 | [小说](https://github.com/Brambleaaaaaa/portfolio/tree/main/novels) · [剧本](https://github.com/Brambleaaaaaa/portfolio/tree/main/screenplays) · [策划案](https://github.com/Brambleaaaaaa/portfolio/tree/main/planning) |
 | **项目运营 / Production** | 独立游戏展会、社区运营与周边设计 | [运营作品](https://github.com/Brambleaaaaaa/portfolio#运营) |
 
