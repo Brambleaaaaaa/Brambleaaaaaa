@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Bramble, Utoecho Games, independent game design and digital production">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101923"/><stop offset="1" stop-color="#202b36"/></linearGradient><linearGradient id="beam"><stop stop-color="#73d6cb"/><stop offset="1" stop-color="#d9b77d"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#91b0ba" stroke-opacity=".07"/></pattern></defs>
+<rect width="1200" height="300" rx="15" fill="url(#bg)"/><rect width="1200" height="300" rx="15" fill="url(#grid)"/><rect x="1" y="1" width="1198" height="298" rx="15" fill="none" stroke="#566670" stroke-opacity=".65"/>
+<path d="M58 38H1142" stroke="#6b898c" stroke-opacity=".35"/><rect x="58" y="36" width="64" height="4" rx="2" fill="#79dbca"/>
+<text x="58" y="29" font-family="monospace" font-size="13" fill="#b2c7c9" letter-spacing="2">UTOECHO GAMES / CREATIVE PORTFOLIO</text>
+<text x="1142" y="29" font-family="monospace" font-size="12" fill="#d9b77d" text-anchor="end">INDEPENDENT STUDIO</text>
+<text x="58" y="127" font-family="Arial,Helvetica,sans-serif" font-size="74" font-weight="700" fill="#f2f4f2" letter-spacing="-1">BRAMBLE</text>
+<text x="62" y="166" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#a9bfc8" letter-spacing="1.6">GAME DESIGN · 3D ART · AI FILM · CREATIVE TOOLS</text>
+<path d="M60 196H720" stroke="url(#beam)" stroke-width="2"/>
+<text x="62" y="225" font-family="monospace" font-size="17" fill="#d7dfdf">From concept to playable worlds.</text>
+<text x="62" y="253" font-family="monospace" font-size="13" fill="#8ba0a8">DESIGN / BUILD / ITERATE / DELIVER</text>
+<g fill="none" stroke-width="1.6"><path d="M907 78 1000 27 1093 78 1093 183 1000 237 907 183Z" stroke="#79dbca"/><path d="M1000 27V132L1093 183M1000 132 907 183M907 78 1000 132 1093 78M954 52V157L1046 210M1046 52V157L954 210" stroke="#79dbca" stroke-opacity=".55"/><circle cx="1000" cy="132" r="74" stroke="#d9b77d" stroke-dasharray="3 9" opacity=".75"/><circle cx="1000" cy="132" r="6" fill="#d9b77d" stroke="none"/></g>
+<g font-family="monospace" font-size="11" fill="#87a3a9"><text x="903" y="260">WORLD / SYSTEM / SHOT</text><text x="1142" y="282" text-anchor="end">PORTFOLIO INDEX  /  01</text></g></svg>
